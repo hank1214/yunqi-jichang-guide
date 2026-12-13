@@ -1,48 +1,119 @@
-# 云起机场使用指南：订阅导入 · 客户端选择 · 常见问题
+# 云起机场 — 三网分线直连 · 台湾 / 日本住宅 IP · 新用户免费试用
 
-> 最后更新：2026-12-10　｜　适用：Windows / macOS / iPhone / 安卓 / Linux
+> 最后更新：2026-12-13　｜　适用：Windows / macOS / iPhone / 安卓 / Linux　｜　价格以 [官网](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214#plans) 为准
 
-这是 [云起机场](https://m.mingfeng-mall.xyz/?utm_source=github_yqguide) 运营方整理的公开使用指南。内容大部分是通用的客户端教程（Clash Verge Rev、FlClash、小火箭、v2rayN、sing-box / Hiddify），用别家机场的订阅也能照着做。
+**云起机场**是一家面向大陆用户的机场（代理订阅服务），本仓库是运营方维护的公开说明和使用指南：套餐价格、客户端下载、订阅导入教程、常见问题都在这里。客户端教程是通用的，用别家订阅也能照着做。
 
-## 目录
+👉 **[免费试用 6 小时 / 2GB](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214)**　｜　[查看套餐](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214#plans)　｜　[一键导入 / 客户端下载](https://m.mingfeng-mall.xyz/start.html?utm_source=gh_hank1214)　｜　[TG 频道 @yunqi_jc](https://t.me/yunqi_jc)
 
-| 篇 | 内容 |
+## 为什么选云起
+
+| 特点 | 说明 |
 | --- | --- |
-| [01 先选客户端](docs/01-choose-client.md) | 各平台推荐哪个客户端、怎么区分「订阅链接」和「节点链接」 |
-| [02 订阅导入（分平台）](docs/02-import-subscription.md) | Clash Verge Rev / FlClash / 小火箭 / v2rayN / sing-box 五种客户端的导入步骤 |
-| [03 连不上怎么排查](docs/03-troubleshooting.md) | 订阅更新失败、全部超时、关代理后上不了网、AI 网站报地区错误 |
-| [04 怎么选套餐](docs/04-plans.md) | 直连和 AI 住宅线路的区别、试用、双12 活动 |
+| 三网分线 | 电信 / 联通 / 移动各有对应入口，晚高峰按自己的运营商选线 |
+| 住宅 IP | 台湾家宽住宅 IP（AI 专用版）、日本住宅 IP，适合对 IP 类型敏感的 ChatGPT、Gemini、Claude 等 AI 服务（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） |
+| 新协议 | VLESS-Reality、Hysteria2 等，Clash Meta (mihomo) / sing-box / 小火箭 / v2rayN 一键导入 |
+| 价格透明 | 直连月付 ¥15 起；另有一年内有效的流量包，适合用量不固定的人 |
+| 先试后买 | 注册即可免费试用 VPS 直连、台湾 AI 住宅各 6 小时 / 2GB，不用付款 |
+| 付款方便 | 支付宝 / 微信付款；付款后 1 天内可申请无理由退款（每个账号一次，活动订单除外，以官网说明为准） |
+
+## 套餐价格（2026-12-15 起新用户价）
+
+| 套餐 | 每月流量 | 月付 | 季付 | 年付 | 适合 |
+| --- | --- | --- | --- | --- | --- |
+| VPS 直连轻量版 | 100GB | ¥15 | ¥36 | ¥126 | 日常浏览、查资料、轻量用户 |
+| VPS 直连畅享版 | 200GB | ¥25 | ¥60 | ¥210 | 看视频、多设备 |
+| 台湾 AI 专用住宅 IP | 500GB | ¥55 | ¥150 | ¥540 | ChatGPT / Gemini / Claude 等 AI 日常使用 |
+| 日本住宅 AI 版 | 100GB | ¥55 | ¥150 | ¥540 | 需要日本住宅 IP 的 AI 用户（名额有限） |
+| 日本住宅 普通版 | 100GB | ¥45 | ¥123 | ¥442.80 | 日本住宅 IP 日常用途（不含 AI 用途） |
+| 基础组合包 | 直连 200GB + 住宅 300GB | ¥45 | ¥121.50 | ¥399 | 直连和住宅都要 |
+| AI 组合包 | 直连 200GB + AI 专用住宅 | ¥75 | ¥189 | ¥680 | AI 重度用户，直连另走 |
+
+**流量包**（一年内用完即可）：直连 100GB ¥15 ／ 300GB ¥39 ／ 1000GB ¥99；AI 住宅 10GB ¥25 起。
+
+- 2026-12-15 前已购买同一套餐同一周期的老用户续费保持原价和原流量。
+- **双12**：北京时间 12/12 00:00 – 12/14 23:59，年付 7 折、季付 8 折、月付 9 折，下单自动生效（流量包不参与）。
+- 涉及 Claude 的说明：Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
+
+## 快速开始（3 步）
+
+1. 打开 [官网](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214) 用常用邮箱（Gmail / QQ 等）注册，点「免费试用」。
+2. 控制台 → 套餐栏「拷贝订阅」，或直接点「一键导入 Clash」。
+3. 按下面的表装好客户端，粘贴订阅、开启系统代理即可。详细步骤见 [02 订阅导入](docs/02-import-subscription.md)。
+
+## 客户端下载
+
+**云起官方客户端 YunqiSafe 2.3.0**（用官网邮箱 + 密码登录，自带断网保护）：
+
+| 平台 | 下载 |
+| --- | --- |
+| Windows 64 位（常用） | [YunqiSafe-2.3.0-win-x64.zip](https://m.mingfeng-mall.xyz/dl/YunqiSafe-2.3.0-win-x64.zip) |
+| Windows ARM64 | [YunqiSafe-2.3.0-win-arm64.zip](https://m.mingfeng-mall.xyz/dl/YunqiSafe-2.3.0-win-arm64.zip) |
+| macOS（Intel / Apple 芯片） | [YunqiSafe-2.3.0-mac.zip](https://m.mingfeng-mall.xyz/dl/YunqiSafe-2.3.0-mac.zip) |
+| Android | [YunqiSafe-2.3.0-android.apk](https://m.mingfeng-mall.xyz/dl/YunqiSafe-2.3.0-android.apk) |
+| 旧电脑 Win7 64 位 / 32 位 | [Win7-x64](https://m.mingfeng-mall.xyz/dl/YunqiSafe-2.3.0-Win7-x64.zip) ／ [Win7-x86](https://m.mingfeng-mall.xyz/dl/YunqiSafe-2.3.0-Win7-x86.zip) |
+
+Windows 解压后双击「YunqiSafe.exe」；Mac 首次打开请右键图标 →「打开」。
+
+**第三方客户端**（订阅通用）：
+
+| 平台 | 推荐 | 获取 |
+| --- | --- | --- |
+| Windows / macOS / Linux | Clash Verge Rev | [GitHub Releases](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
+| 安卓 / 桌面 | FlClash | [GitHub Releases](https://github.com/chen08209/FlClash/releases) |
+| 全平台 | Hiddify（sing-box 内核） | [GitHub Releases](https://github.com/hiddify/hiddify-app/releases) |
+| Windows | v2rayN | [GitHub Releases](https://github.com/2dust/v2rayN/releases) |
+| iPhone / iPad | 小火箭 Shadowrocket、Karing | App Store 外区账号下载 |
 
 ## 30 秒看懂
 
 | 你的情况 | 推荐做法 |
 | --- | --- |
-| Windows / Mac 电脑 | 装 **Clash Verge Rev**，在「订阅」里粘贴链接，开「系统代理」 |
-| 安卓手机 | 装 **FlClash** 或 **Hiddify**，添加订阅后点连接 |
-| iPhone / iPad | 外区 Apple ID 下载 **小火箭（Shadowrocket）** 或 **Karing**，点右上角 + 粘贴订阅 |
-| 订阅更新失败 | 先关掉代理再更新；还是不行就把链接粘到浏览器看能不能打开 |
-| ChatGPT、Claude 等 AI 网站提示地区不可用 | 换到 AI 专用住宅线路，清浏览器缓存后重新登录（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） |
+| Windows / Mac 电脑 | 装 YunqiSafe 或 Clash Verge Rev，粘贴订阅，开「系统代理」 |
+| 安卓手机 | 装 YunqiSafe、FlClash 或 Hiddify，添加订阅后点连接 |
+| iPhone / iPad | 小火箭或 Karing，右上角 + 粘贴订阅 |
+| 订阅更新失败 | 先关掉代理再更新；还不行就把链接粘到浏览器看能否打开 |
+| AI 网站提示地区不可用 | 换到 AI 专用住宅线路，清浏览器缓存后重新登录（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） |
 
-## 云起机场简介
+## 常见问题
 
-- **线路**：VPS 直连（电信 / 联通 / 移动分线）、台湾 AI 专用住宅 IP、日本住宅、美日 ISP 线路
-- **客户端**：订阅一键导入小火箭、Karing、Hiddify、Clash、sing-box、v2rayN 等
-- **试用**：新用户 VPS 直连、台湾 AI 专用住宅 IP 各可免费试用 **6 小时 / 2GB**，不用付款
-- **价格**：直连轻量 **月付 ¥12 起**；支付宝 / 微信付款
-- **双12**：北京时间 **12/12 00:00 – 12/14 23:59**，年付 7 折、季付 8 折、月付 9 折，下单时自动生效
-- **售后**：控制台客服、[TG 频道 @yunqi_jc](https://t.me/yunqi_jc) 发布维护和线路公告；网站打不开时可用 [备用地址](https://yq.hankli1214.xyz/?utm_source=github_yqguide) 或 [发布页](https://go.yqlink.top:8443/go/)
+**能先试用吗？**　注册后 VPS 直连、台湾 AI 专用住宅各可免费试用一次（6 小时、2GB），日本住宅可试用 24 小时（名额有限）。不用付款。
 
-👉 [免费试用 6 小时](https://m.mingfeng-mall.xyz/?utm_source=github_yqguide)　｜　[方案价格](https://m.mingfeng-mall.xyz/?utm_source=github_yqguide#plans)　｜　[站内完整教程](https://m.mingfeng-mall.xyz/guide/?utm_source=github_yqguide)
+**直连和住宅有什么区别？**　直连走机房线路，速度快、价格低，适合日常；住宅 IP 出口是家庭宽带，更适合对 IP 类型敏感的 AI 服务和网站。详见 [04 怎么选套餐](docs/04-plans.md)。
+
+**一个账号能用几台设备？**　同一订阅可在多台自己的设备上使用，具体限制以官网为准；订阅链接相当于密码，不要公开分享。
+
+**怎么付款、能退款吗？**　支付宝 / 微信。付款后 1 天内可申请无理由退款（每个账号一次，活动订单除外）。
+
+**官网打不开怎么办？**　用 [备用地址](https://yq.hankli1214.xyz/?utm_source=gh_hank1214) 或 [发布页](https://go.yqlink.top:8443/go/)（汇总所有可用入口），也可以关注 [TG 频道 @yunqi_jc](https://t.me/yunqi_jc) 看最新地址。
+
+**连不上怎么排查？**　见 [03 连不上怎么排查](docs/03-troubleshooting.md)。
+
+## 指南目录
+
+| 篇 | 内容 |
+| --- | --- |
+| [01 先选客户端](docs/01-choose-client.md) | 各平台推荐哪个客户端、怎么区分「订阅链接」和「节点链接」 |
+| [02 订阅导入（分平台）](docs/02-import-subscription.md) | Clash Verge Rev / FlClash / 小火箭 / v2rayN / sing-box 导入步骤 |
+| [03 连不上怎么排查](docs/03-troubleshooting.md) | 订阅更新失败、全部超时、关代理后上不了网、AI 网站报地区错误 |
+| [04 怎么选套餐](docs/04-plans.md) | 直连、住宅、组合包、流量包怎么选 |
+
+站内还有 100+ 篇图文教程：[云起教程中心](https://m.mingfeng-mall.xyz/guide/?utm_source=gh_hank1214)。
 
 ### 另一个产品：Windows 远程电脑
 
-浏览器打开就能用的 Windows 桌面，预装微信、WPS、VS Code、Cursor、Claude Code（Claude 账号需自备，限 Anthropic 支持的国家/地区使用），手机也能连。适合在外面临时办公、用 AI 编程工具。有大陆线路入口，可免费试用 6 小时。[了解 Windows 远程电脑](https://m.mingfeng-mall.xyz/rd.html?utm_source=github_yqguide)
+浏览器打开就能用的 Windows 桌面，预装微信、WPS、VS Code、Cursor、Claude Code（Claude 账号需自备，限 Anthropic 支持的国家/地区使用），手机也能连，有大陆线路入口，可免费试用。[了解 Windows 远程电脑](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_hank1214)
+
+## 合作与推广
+
+- 邀请返利：注册即有专属邀请链接，好友付款按比例返利，可提现。
+- 测评 / 导航站 / 清单维护者：可申请 30 天测评账号和专属合作返利，请开 [Issue](https://github.com/hank1214/yunqi-jichang-guide/issues) 或在 TG 频道联系。
 
 ## 使用须知
 
-- 请遵守所在地法律法规和各网站的服务条款，不要用于违法用途；
+- 请遵守所在地法律法规和各网站的服务条款，不得用于违法用途；
 - 订阅链接等同于账号密码，不要发到公开群或网页上；泄露了在控制台重置即可；
-- 本指南的客户端教程以各客户端 2026 年 12 月的版本为准，界面有变化时以客户端为准。
+- 客户端教程以 2026 年 12 月的版本为准，界面有变化时以客户端为准。
 
 欢迎提 Issue 指出错误或补充其他客户端的教程。
 
