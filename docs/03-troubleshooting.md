@@ -9,7 +9,7 @@
 - **先关代理再更新**：代理开着时，客户端可能用一个已经失效的节点去拉订阅；
 - 把订阅链接粘到浏览器，能看到一串内容说明链接没问题，问题在客户端；
 - 换网络（Wi-Fi ↔ 手机流量）再试，部分公司 / 学校网络会拦截；
-- 云起用户：官网打不开时，用 [备用地址](https://yq.hankli1214.xyz/?utm_source=github_yqguide) 或 [发布页](https://go.yqlink.top:8443/go/) 登录控制台。
+- 云起用户：官网打不开时，用 [备用地址](https://yq.hankli1214.xyz/?utm_source=gh_hank1214) 或 [发布页](https://go.yqlink.top:8443/go/) 登录控制台。
 
 ## 2. 节点全部超时
 

@@ -12,7 +12,7 @@
 4. 左侧「代理」里选节点，模式选「规则」；
 5. 回到「设置」打开「系统代理」。浏览器打开 google.com 测试。
 
-常见报错（订阅格式错误、端口被占用、服务模式未安装）见 [站内 Clash Verge 报错排查](https://m.mingfeng-mall.xyz/guide/clash-verge-baocuo.html?utm_source=github_yqguide)。
+常见报错（订阅格式错误、端口被占用、服务模式未安装）见 [站内 Clash Verge 报错排查](https://m.mingfeng-mall.xyz/guide/clash-verge-baocuo.html?utm_source=gh_hank1214)。
 
 ## FlClash（安卓 / 也有桌面版）
 
@@ -28,7 +28,7 @@
 3. 首页选一个节点，打开顶部开关；
 4. 设置 → 订阅 → 打开「打开时更新」，以后线路变动会自动更新。
 
-导入失败（提示「无效」或节点为空）见 [小火箭导入订阅失败](https://m.mingfeng-mall.xyz/guide/xiaohuojian-daoru-dingyue-shibai.html?utm_source=github_yqguide)。
+导入失败（提示「无效」或节点为空）见 [小火箭导入订阅失败](https://m.mingfeng-mall.xyz/guide/xiaohuojian-daoru-dingyue-shibai.html?utm_source=gh_hank1214)。
 
 ## v2rayN（Windows）
 
