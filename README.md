@@ -100,11 +100,11 @@ Windows 解压后双击「YunqiSafe.exe」；Mac 首次打开请右键图标 →
 | [03 连不上怎么排查](docs/03-troubleshooting.md) | 订阅更新失败、全部超时、关代理后上不了网、AI 网站报地区错误 |
 | [04 怎么选套餐](docs/04-plans.md) | 直连、住宅、组合包、流量包怎么选 |
 
-站内还有 100+ 篇图文教程：[云起教程中心](https://m.mingfeng-mall.xyz/guide/?utm_source=gh_hank1214)。
+站内还有 280+ 篇图文教程：[云起教程中心](https://m.mingfeng-mall.xyz/guide/?utm_source=gh_hank1214)。
 
-### 另一个产品：Windows 远程电脑
+### 另一个产品：AI 专用云电脑
 
-浏览器打开就能用的 Windows 桌面，预装微信、WPS、VS Code、Cursor、Claude Code（Claude 账号需自备，限 Anthropic 支持的国家/地区使用），手机也能连，有大陆线路入口，可免费试用。[了解 Windows 远程电脑](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_hank1214)
+一人一台独立 Windows 11，网易 UU 远程直连，按小时租用（1 小时起），每次用完自动还原；预装 Chrome、Claude Code、Codex、Cursor、VS Code 等（Claude 账号需自备，限 Anthropic 支持的国家/地区使用），电脑走台湾网络出口。原「Windows 远程电脑」已停止销售。[了解 AI 专用云电脑](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_hank1214)
 
 ## 合作与推广
 
