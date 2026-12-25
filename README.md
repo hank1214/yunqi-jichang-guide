@@ -6,18 +6,18 @@
 
 👉 **[免费试用 6 小时 / 2GB](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214)**　｜　[查看套餐](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214#plans)　｜　[一键导入 / 客户端下载](https://m.mingfeng-mall.xyz/start.html?utm_source=gh_hank1214)　｜　[TG 频道 @yunqi_jc](https://t.me/yunqi_jc)
 
-## 1 天体验卡：¥5 / ¥10，用付费线路完整试一天
+## 1 天体验卡：¥5 / ¥10，不限速，测满一整天
 
 免费试用只有 6 小时 / 2GB，来不及测晚高峰的话，可以买一张体验卡：
 
 | 体验卡 | 价格 | 流量 | 时长 | 适合 |
 | --- | --- | --- | --- | --- |
-| VPS 直连 | **¥5** | 20GB | 24 小时 | 看视频、下载、测晚高峰速度，或者临时用一天 |
+| VPS 直连 | **¥5** | 20GB | 24 小时 | 新加坡线路，和免费试用同一条；看视频、测晚高峰速度，或者临时用一天 |
 | 台湾原生家宽 · AI 专用 | **¥10** | 10GB | 24 小时 | 试 ChatGPT / Gemini / Claude 在台湾住宅 IP 下的效果（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） |
 
-不自动续费，最多 2 台设备，不支持优惠码；AI 体验卡用的是共享住宅出口，月付才分配固定出口。
+两种都不限速，不自动续费，最多 2 台设备，不支持优惠码；AI 体验卡用的是共享住宅出口，月付才分配固定出口。
 
-👉 **[购买 1 天体验卡](https://m.mingfeng-mall.xyz/?utm_source=gh_daypass#plans)**
+👉 **[购买 1 天体验卡](https://m.mingfeng-mall.xyz/?utm_source=gh_daypass#plans)**　｜　[这一天怎么测：时间表和判断方法](docs/05-one-day-test.md)
 
 ## 为什么选云起
 
@@ -110,6 +110,7 @@ Windows 解压后双击「YunqiSafe.exe」；Mac 首次打开请右键图标 →
 | [02 订阅导入（分平台）](docs/02-import-subscription.md) | Clash Verge Rev / FlClash / 小火箭 / v2rayN / sing-box 导入步骤 |
 | [03 连不上怎么排查](docs/03-troubleshooting.md) | 订阅更新失败、全部超时、关代理后上不了网、AI 网站报地区错误 |
 | [04 怎么选套餐](docs/04-plans.md) | 直连、住宅、组合包、流量包怎么选 |
+| [05 用一天判断一个机场](docs/05-one-day-test.md) | 分时段测试表、怎么测才准、结果怎么看、流量怎么估 |
 
 站内还有 280+ 篇图文教程：[云起教程中心](https://m.mingfeng-mall.xyz/guide/?utm_source=gh_hank1214)。
 
