@@ -50,4 +50,4 @@
 - 体验卡只有上表的线路；月付直连还有日本、韩国等地区，月付 AI 住宅会分配固定出口。月付和体验卡的线路、限速规则不完全相同，买月付后建议再测一次晚高峰。
 - Claude 账号需自备，限 Anthropic 支持的国家/地区使用。
 
-[购买 1 天体验卡](https://m.mingfeng-mall.xyz/?utm_source=gh_daypass_day#plans)　｜　[套餐怎么选](04-plans.md)　｜　打不开官网时走 [发布页](https://go.yqlink.top:8443/go/)
+[购买 1 天体验卡](https://go.tinyfernpot.garden/?utm_source=gh_daypass_day#plans)　｜　[套餐怎么选](04-plans.md)　｜　打不开官网时走 [发布页](https://go.yqlink.top:8443/go/)
