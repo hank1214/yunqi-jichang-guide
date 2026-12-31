@@ -1,10 +1,10 @@
 # 云起机场 — 三网分线直连 · 台湾 / 日本住宅 IP · 新用户免费试用
 
-> 最后更新：2026-12-25　｜　适用：Windows / macOS / iPhone / 安卓 / Linux　｜　价格以 [官网](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214#plans) 为准
+> 最后更新：2026-12-25　｜　适用：Windows / macOS / iPhone / 安卓 / Linux　｜　价格以 [官网](https://go.tinyfernpot.garden/?utm_source=gh_hank1214#plans) 为准
 
 **云起机场**是一家面向大陆用户的机场（代理订阅服务），本仓库是运营方维护的公开说明和使用指南：套餐价格、客户端下载、订阅导入教程、常见问题都在这里。客户端教程是通用的，用别家订阅也能照着做。
 
-👉 **[免费试用 6 小时 / 2GB](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214)**　｜　[查看套餐](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214#plans)　｜　[一键导入 / 客户端下载](https://m.mingfeng-mall.xyz/start.html?utm_source=gh_hank1214)　｜　[TG 频道 @yunqi_jc](https://t.me/yunqi_jc)
+👉 **[免费试用 6 小时 / 2GB](https://go.tinyfernpot.garden/?utm_source=gh_hank1214)**　｜　[查看套餐](https://go.tinyfernpot.garden/?utm_source=gh_hank1214#plans)　｜　[一键导入 / 客户端下载](https://go.tinyfernpot.garden/start.html?utm_source=gh_hank1214)　｜　[TG 频道 @yunqi_jc](https://t.me/yunqi_jc)
 
 ## 1 天体验卡：¥5 / ¥10，不限速，测满一整天
 
@@ -17,7 +17,7 @@
 
 两种都不限速，不自动续费，最多 2 台设备，不支持优惠码；AI 体验卡用的是共享住宅出口，月付才分配固定出口。
 
-👉 **[购买 1 天体验卡](https://m.mingfeng-mall.xyz/?utm_source=gh_daypass#plans)**　｜　[这一天怎么测：时间表和判断方法](docs/05-one-day-test.md)
+👉 **[购买 1 天体验卡](https://go.tinyfernpot.garden/?utm_source=gh_daypass#plans)**　｜　[这一天怎么测：时间表和判断方法](docs/05-one-day-test.md)
 
 ## 为什么选云起
 
@@ -50,7 +50,7 @@
 
 ## 快速开始（3 步）
 
-1. 打开 [官网](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214) 用常用邮箱（Gmail / QQ 等）注册，点「免费试用」。
+1. 打开 [官网](https://go.tinyfernpot.garden/?utm_source=gh_hank1214) 用常用邮箱（Gmail / QQ 等）注册，点「免费试用」。
 2. 控制台 → 套餐栏「拷贝订阅」，或直接点「一键导入 Clash」。
 3. 按下面的表装好客户端，粘贴订阅、开启系统代理即可。详细步骤见 [02 订阅导入](docs/02-import-subscription.md)。
 
@@ -60,11 +60,11 @@
 
 | 平台 | 下载 |
 | --- | --- |
-| Windows 64 位（常用） | [YunqiSafe-2.3.0-win-x64.zip](https://m.mingfeng-mall.xyz/dl/YunqiSafe-2.3.0-win-x64.zip) |
-| Windows ARM64 | [YunqiSafe-2.3.0-win-arm64.zip](https://m.mingfeng-mall.xyz/dl/YunqiSafe-2.3.0-win-arm64.zip) |
-| macOS（Intel / Apple 芯片） | [YunqiSafe-2.3.0-mac.zip](https://m.mingfeng-mall.xyz/dl/YunqiSafe-2.3.0-mac.zip) |
-| Android | [YunqiSafe-2.3.0-android.apk](https://m.mingfeng-mall.xyz/dl/YunqiSafe-2.3.0-android.apk) |
-| 旧电脑 Win7 64 位 / 32 位 | [Win7-x64](https://m.mingfeng-mall.xyz/dl/YunqiSafe-2.3.0-Win7-x64.zip) ／ [Win7-x86](https://m.mingfeng-mall.xyz/dl/YunqiSafe-2.3.0-Win7-x86.zip) |
+| Windows 64 位（常用） | [YunqiSafe-2.3.0-win-x64.zip](https://go.tinyfernpot.garden/dl/YunqiSafe-2.3.0-win-x64.zip) |
+| Windows ARM64 | [YunqiSafe-2.3.0-win-arm64.zip](https://go.tinyfernpot.garden/dl/YunqiSafe-2.3.0-win-arm64.zip) |
+| macOS（Intel / Apple 芯片） | [YunqiSafe-2.3.0-mac.zip](https://go.tinyfernpot.garden/dl/YunqiSafe-2.3.0-mac.zip) |
+| Android | [YunqiSafe-2.3.0-android.apk](https://go.tinyfernpot.garden/dl/YunqiSafe-2.3.0-android.apk) |
+| 旧电脑 Win7 64 位 / 32 位 | [Win7-x64](https://go.tinyfernpot.garden/dl/YunqiSafe-2.3.0-Win7-x64.zip) ／ [Win7-x86](https://go.tinyfernpot.garden/dl/YunqiSafe-2.3.0-Win7-x86.zip) |
 
 Windows 解压后双击「YunqiSafe.exe」；Mac 首次打开请右键图标 →「打开」。
 
@@ -112,7 +112,7 @@ Windows 解压后双击「YunqiSafe.exe」；Mac 首次打开请右键图标 →
 | [04 怎么选套餐](docs/04-plans.md) | 直连、住宅、组合包、流量包怎么选 |
 | [05 用一天判断一个机场](docs/05-one-day-test.md) | 分时段测试表、怎么测才准、结果怎么看、流量怎么估 |
 
-站内还有 280+ 篇图文教程：[云起教程中心](https://m.mingfeng-mall.xyz/guide/?utm_source=gh_hank1214)。
+站内还有 280+ 篇图文教程：[云起教程中心](https://go.tinyfernpot.garden/guide/?utm_source=gh_hank1214)。
 
 ## 合作与推广
 
