@@ -2,7 +2,7 @@
 
 [← 返回目录](../README.md)
 
-> 价格和活动以 [官网方案页](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214#plans) 为准，本页按 2026-12-23 的官网定价整理。
+> 价格和活动以 [官网方案页](https://go.tinyfernpot.garden/?utm_source=gh_hank1214#plans) 为准，本页按 2026-12-23 的官网定价整理。
 
 ## 线路类型
 
@@ -12,7 +12,7 @@
 | 台湾 AI 专用住宅 IP | ChatGPT、Gemini、Claude 等 AI 工具（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） | 家庭宽带出口，登录更少被要求验证（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） |
 | 日本住宅 | 需要日本家宽出口的场景 | AI 版名额有限；普通版不含 AI 用途 |
 | 组合包 | 直连和住宅都要 | 一个订阅同时含直连和住宅流量，比分开买便宜 |
-| 1 天体验卡 | 试用 6 小时不够，想测满一天 | VPS 直连 ¥5 / 20GB（新加坡线路，和免费试用同一条）；台湾 AI 住宅 ¥10 / 10GB。不限速，24 小时，2 台设备，不自动续费（[购买](https://m.mingfeng-mall.xyz/?utm_source=gh_daypass#plans)） |
+| 1 天体验卡 | 试用 6 小时不够，想测满一天 | VPS 直连 ¥5 / 20GB（新加坡线路，和免费试用同一条）；台湾 AI 住宅 ¥10 / 10GB。不限速，24 小时，2 台设备，不自动续费（[购买](https://go.tinyfernpot.garden/?utm_source=gh_daypass#plans)） |
 | 流量包 | 用量不固定、当备用 | 一年内用完即可，直连 100GB ¥15 起 |
 
 ## 价格一览
@@ -42,4 +42,4 @@
 2. 只用来上网查资料选直连；主要用 AI 工具再加住宅线路，或直接选组合包；
 3. 不确定流量够不够就先买月付，用一个月看控制台的流量统计再决定是否换年付；用量很少的可以只买流量包。
 
-[免费试用 6 小时](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214)　｜　[官方频道 @yunqi_jc](https://t.me/yunqi_jc)
+[免费试用 6 小时](https://go.tinyfernpot.garden/?utm_source=gh_hank1214)　｜　[官方频道 @yunqi_jc](https://t.me/yunqi_jc)
